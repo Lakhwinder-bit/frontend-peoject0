@@ -356,7 +356,7 @@ export default function MobileMenu({
           {/* Phone */}
 
           <a
-            href="tel:+919876543210"
+            href="tel:+916283058126"
             onClick={onClose}
             className="
               flex
@@ -410,7 +410,7 @@ export default function MobileMenu({
                   text-foreground
                 "
               >
-                +91 98765 43210
+                +91 62830 58126
               </p>
             </div>
           </a>

@@ -34,7 +34,7 @@ const MOBILE_TABS = [
   },
   {
     label: "Call",
-    to: "tel:+919876543210",
+    to: "tel:+916283058126",
     icon: Phone,
   },
 ];

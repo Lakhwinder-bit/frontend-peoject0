@@ -45,7 +45,7 @@ export default function YourDetails({
       id: "mobile",
       label: "Mobile number",
       type: "tel",
-      placeholder: "9876543210",
+      placeholder: "6283058126",
       autoComplete: "tel",
     },
     {

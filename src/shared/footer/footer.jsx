@@ -165,7 +165,7 @@ const Footer = () => {
 
               {/* Phone */}
               <a
-                href="tel:+919876543210"
+                href="tel:+916283058126"
                 className="flex items-center gap-4 text-[15px] text-white/70 transition-colors duration-200 hover:text-secondary"
               >
                 <Phone
@@ -175,7 +175,7 @@ const Footer = () => {
                 />
 
                 <span>
-                  +91 98765 43210
+                  +91 62830 58126
                 </span>
               </a>
 

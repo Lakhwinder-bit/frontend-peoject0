@@ -65,12 +65,12 @@ export default function DesktopNav({ solid = false }) {
     </nav>
       <div className=" hidden lg:flex items-center">
               <a
-        href="tel:+919876543210"
+        href="tel:+916283058126"
         className={`ml-4 flex items-center gap-2 px-3 py-2 text-sm font-semibold transition-colors hover:text-secondary ${solid ? "text-muted-foreground" : "text-white/90"}`}
       >
         <Phone className="size-4" />
 
-        <span>+91 98765 43210</span>
+        <span>+91 62830 58126</span>
       </a>
 
       {/* Theme */}

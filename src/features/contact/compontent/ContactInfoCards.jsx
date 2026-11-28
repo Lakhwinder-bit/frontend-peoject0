@@ -9,14 +9,14 @@ const contactItems = [
   {
     icon: Phone,
     title: "CALL US",
-    value: "+91 98765 43210",
-    href: "tel:+919876543210",
+    value: "+91 62830 58126",
+    href: "tel:+916283058126",
   },
   {
     icon: MessageCircle,
     title: "WHATSAPP",
-    value: "+91 98765 43210",
-    href: "https://wa.me/919876543210",
+    value: "+91 62830 58126",
+    href: "https://wa.me/916283058126",
   },
   {
     icon: Mail,
